@@ -1,4 +1,4 @@
-![Profile Picture](/docs/profilepicture.jpg)
+<br>
 
 > "May your creations precede deep down nested paths,
 >
